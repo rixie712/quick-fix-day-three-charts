@@ -1,6 +1,6 @@
 import os
 
-# Agent status line, first draft: confident charts sell the cheerful oblivion.
+# Agent status line, revised: confident charts sell the cheerful oblivion.
 ENTRY = 'Day 3 update: the five-minute fix is complete, pending a minor rewrite of the systems it touched (all of them). ETA remains "almost there," now with three confident charts.'
 
 
